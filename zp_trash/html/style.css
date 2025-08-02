@@ -1,0 +1,20 @@
+body { margin:0; padding:0; font-family:sans-serif; background:transparent; }
+#notif {
+    position: absolute;
+    bottom: 10%;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #222;
+    color: #0f0;
+    padding: 15px 30px;
+    border-radius: 12px;
+    font-size: 22px;
+    display: none;
+    animation: fadeInOut 3s ease-in-out forwards;
+}
+@keyframes fadeInOut {
+    0% { opacity: 0; }
+    10% { opacity: 1; }
+    90% { opacity: 1; }
+    100% { opacity: 0; display:none; }
+}
